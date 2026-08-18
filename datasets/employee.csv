@@ -1,0 +1,16 @@
+employee_id,candidate_name,experience_years,education_level,skills_count,communication_score,aptitude_score,interview_score,performance_rating,passed_interview,high_performer
+EMP001,Aarav Sharma,4,M.Tech,8,88,85,86,4.5,1,1
+EMP002,Priya Patel,2,B.Tech,6,75,70,72,3.8,1,0
+EMP003,Rahul Verma,5,B.Tech,9,92,90,91,4.8,1,1
+EMP004,Sneha Gupta,1,B.Sc,4,65,60,62,3.2,0,0
+EMP005,Vikram Singh,6,M.Tech,10,85,88,87,4.6,1,1
+EMP006,Ananya Roy,3,B.Tech,7,80,78,79,4.0,1,0
+EMP007,Rohan Joshi,2,BCA,5,70,72,71,3.5,1,0
+EMP008,Kavya Reddy,4,M.S.,8,90,92,91,4.7,1,1
+EMP009,Aditya Nair,5,B.Tech,8,84,82,83,4.2,1,1
+EMP010,Meera Kapoor,1,B.Tech,4,58,62,60,2.9,0,0
+EMP011,Siddharth Das,7,Ph.D.,11,95,96,96,4.9,1,1
+EMP012,Neha Bhat,3,MBA,6,82,80,81,4.1,1,0
+EMP013,Karan Malhotra,2,B.E.,5,68,66,67,3.4,0,0
+EMP014,Pooja Saxena,4,B.Tech,7,86,84,85,4.3,1,1
+EMP015,Amit Choudhury,6,M.Tech,9,89,91,90,4.6,1,1

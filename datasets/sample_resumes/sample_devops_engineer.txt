@@ -1,0 +1,31 @@
+Vikramaditya Rao
+Email: vikram.rao@example.com
+Phone: +91 91234 56789
+Location: Hyderabad, India
+
+PROFESSIONAL SUMMARY
+Senior DevOps & Cloud Infrastructure Engineer with 5 years of experience automating CI/CD pipelines, containerizing applications with Docker and Kubernetes, and managing AWS cloud architecture using Terraform.
+
+SKILLS
+Cloud Platform: AWS (EC2, S3, ECS, EKS, CloudWatch, IAM)
+Containers & Orchestration: Docker, Kubernetes, Helm
+IaC & CI/CD: Terraform, Jenkins, GitHub Actions, GitLab CI
+OS & Scripting: Linux, Bash, Python, Ansible, Git
+
+EXPERIENCE
+Lead DevOps Engineer | CloudOps Networks (2021 - Present)
+- Architected automated CI/CD deployment pipelines on AWS using Terraform, Docker, and Kubernetes.
+- Reduced cloud infrastructure monthly deployment times from 4 hours to under 15 minutes.
+- Implemented Prometheus and Grafana monitoring stacks for 99.99% system availability.
+
+Systems Administrator | Tech Infra Solutions (2019 - 2021)
+- Managed Linux server infrastructure and automated routine system administration tasks using Bash and Ansible.
+- Configured network security firewalls and SSL/TLS certificates for enterprise client applications.
+
+EDUCATION
+Bachelor of Technology (B.Tech) in Information Technology
+JNTU Hyderabad, 2019
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect Associate
+- Certified Kubernetes Administrator (CKA)

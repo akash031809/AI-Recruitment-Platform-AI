@@ -1,0 +1,47 @@
+# Git Ignore for AI Recruitment Platform
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Model files (large binaries - track with Git LFS or DVC)
+# models/*.pkl  # Uncomment if using DVC/LFS
+
+# Uploaded files (user data - never commit)
+uploads/
+*.pdf
+*.docx
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Logs
+*.log
+logs/
+
+# Streamlit local config
+.streamlit/secrets.toml

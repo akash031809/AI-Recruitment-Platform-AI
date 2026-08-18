@@ -1,0 +1,33 @@
+Priya Sharma
+Email: priya.sharma@example.com
+Phone: +91 98123 45678
+Location: Mumbai, India
+
+PROFESSIONAL SUMMARY
+Experienced Data Scientist with 4+ years of expertise in statistical modeling, predictive analytics, Machine Learning, Python, R, and SQL. Skilled in transforming complex datasets into actionable business intelligence using Tableau and Pandas.
+
+SKILLS
+Programming & Data: Python, R, SQL, Pandas, NumPy, Statistics, Scikit-learn
+Machine Learning: Linear Regression, Random Forest, XGBoost, Clustering, Time Series
+Visualization & BI: Tableau, Power BI, Matplotlib, Seaborn
+Tools: Git, Jupyter, Snowflake, PostgreSQL
+
+EXPERIENCE
+Senior Data Scientist | Analytics Global (2022 - Present)
+- Engineered end-to-end data science pipelines for predictive customer churn analysis.
+- Built interactive Tableau dashboards for executive leadership, reporting real-time business telemetry.
+- Trained machine learning classifiers on large transactional datasets using Scikit-learn.
+
+Data Analyst | Insight Tech (2020 - 2022)
+- Performed EDA and statistical hypothesis testing on user behavior data.
+- Optimized SQL queries and automated ETL data ingestion scripts.
+
+EDUCATION
+Master of Science (M.S.) in Statistics & Data Analytics
+University of Mumbai, 2020
+
+Bachelor of Science (B.Sc) in Statistics
+Delhi University, 2018
+
+CERTIFICATIONS
+- Microsoft Certified Data Scientist Associate

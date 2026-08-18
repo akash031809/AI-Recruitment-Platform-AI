@@ -1,0 +1,6 @@
+{
+  "resume_classifier_accuracy": 100.0,
+  "salary_model_r2": 0.986,
+  "interview_model_accuracy": 100.0,
+  "success_model_accuracy": 100.0
+}

@@ -1,0 +1,30 @@
+Rohan Mehta
+Email: rohan.mehta@example.com
+Phone: +91 95432 10987
+Location: Pune, India
+
+PROFESSIONAL SUMMARY
+Backend Software Engineer with 4 years of experience building high-throughput microservices using Java, Spring Boot, SQL databases, Git, Docker, and REST APIs.
+
+SKILLS
+Programming Languages: Java, C++, SQL, Python
+Frameworks: Spring Boot, Spring MVC, Hibernate, Microservices, REST API
+Databases: PostgreSQL, MySQL, Redis, MongoDB
+Tools & DevOps: Git, Maven, Docker, Kubernetes, Jenkins, Postman
+
+EXPERIENCE
+Software Engineer | CoreTech Solutions (2021 - Present)
+- Developed enterprise microservices using Java and Spring Boot processing over 1M daily requests.
+- Optimized database query performance and configured Redis caching layer, reducing API latency by 45%.
+- Integrated RESTful endpoints and built robust unit tests using JUnit and Mockito.
+
+Associate Software Engineer | SoftSys India (2020 - 2021)
+- Maintained legacy Java monolith codebase and assisted in migrating core modules to microservice architecture.
+- Managed database migrations and version control workflows with Git and PostgreSQL.
+
+EDUCATION
+Bachelor of Engineering (B.E.) in Computer Science
+Pune University, 2020
+
+CERTIFICATIONS
+- Oracle Certified Professional, Java SE Application Developer

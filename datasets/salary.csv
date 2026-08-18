@@ -1,0 +1,31 @@
+job_role,experience_years,education_level,num_skills,location,salary_lpa
+AI Engineer,1,B.Tech,5,Bangalore,7.5
+AI Engineer,3,B.Tech,7,Bangalore,12.5
+AI Engineer,5,M.Tech,9,Bangalore,18.0
+AI Engineer,7,M.Tech,10,Bangalore,24.0
+Machine Learning Engineer,2,B.Tech,6,Hyderabad,9.0
+Machine Learning Engineer,4,M.Tech,8,Bangalore,14.5
+Machine Learning Engineer,6,B.Tech,9,Pune,19.0
+Data Scientist,1,B.Sc,4,Mumbai,6.5
+Data Scientist,3,M.S.,7,Bangalore,11.0
+Data Scientist,5,Ph.D.,9,Bangalore,17.5
+Data Scientist,8,Ph.D.,11,Bangalore,26.0
+Web Developer,1,BCA,4,Delhi,4.5
+Web Developer,3,B.Tech,6,Pune,7.8
+Web Developer,5,B.Tech,8,Bangalore,12.0
+Software Engineer,1,B.Tech,4,Bangalore,6.0
+Software Engineer,3,B.Tech,6,Hyderabad,10.5
+Software Engineer,5,M.Tech,8,Bangalore,15.0
+Software Engineer,8,B.Tech,10,Bangalore,22.0
+DevOps Engineer,2,B.Tech,5,Pune,8.5
+DevOps Engineer,4,B.Tech,7,Bangalore,13.5
+DevOps Engineer,6,B.Tech,9,Hyderabad,18.5
+HR Specialist,2,BBA,4,Delhi,5.0
+HR Specialist,4,MBA,6,Mumbai,8.2
+HR Specialist,7,MBA,7,Bangalore,12.5
+Frontend Developer,2,B.Tech,5,Bangalore,7.8
+Frontend Developer,4,B.Tech,7,Pune,12.0
+Data Engineer,3,B.Tech,7,Bangalore,12.5
+Data Engineer,6,M.Tech,9,Hyderabad,19.5
+Cybersecurity Analyst,3,B.Tech,6,Bangalore,11.0
+Cybersecurity Analyst,5,B.Tech,8,Delhi,16.0

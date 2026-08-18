@@ -1,0 +1,34 @@
+Alex Mercer
+Email: alex.mercer@example.com
+Phone: +91 98765 43210
+Location: Bangalore, India
+
+PROFESSIONAL SUMMARY
+Senior AI & Machine Learning Engineer with over 4 years of experience designing and deploying scalable deep learning models, natural language processing (NLP) pipelines, and intelligent recommendation systems.
+
+SKILLS
+Programming: Python, SQL, C++
+Machine Learning & Deep Learning: TensorFlow, PyTorch, Scikit-learn, XGBoost, Keras
+NLP & LLMs: spaCy, NLTK, Sentence Transformers, Hugging Face, LangChain
+Cloud & MLOps: AWS, Docker, Kubernetes, Fast-API, Git, MLflow
+
+EXPERIENCE
+AI Engineer | TechVision Solutions (2022 - Present)
+- Developed an automated resume parsing and matching system using Sentence Transformers and Scikit-learn, increasing recruitment throughput by 40%.
+- Fine-tuned BERT embeddings for domain-specific candidate scoring and skill extraction.
+- Built RESTful inference services deployed on AWS ECS with Docker containers.
+
+Machine Learning Developer | DataSphere Analytics (2020 - 2022)
+- Built predictive performance models and salary estimators using Random Forest Regressor and XGBoost.
+- Analyzed large tabular datasets with Pandas, NumPy, and SQL.
+
+EDUCATION
+Master of Technology (M.Tech) in Computer Science & AI
+Indian Institute of Technology (IIT), 2020
+
+Bachelor of Technology (B.Tech) in Computer Science
+Anna University, 2018
+
+CERTIFICATIONS
+- AWS Certified Machine Learning Specialty
+- TensorFlow Developer Certificate

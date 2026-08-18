@@ -1,0 +1,11 @@
+candidate_id,name,applied_role,experience_years,education,skills,certifications,match_score,status
+CAND001,Dr. Rajesh Kumar,AI Engineer,6,M.Tech,"Python, Machine Learning, TensorFlow, PyTorch, Deep Learning, SQL, NLP",AWS Certified Machine Learning Specialty,95,Shortlisted
+CAND002,Priya Sharma,Data Scientist,4,M.S.,"Python, Machine Learning, Statistics, R, SQL, Pandas, Scikit-learn",Microsoft Certified Data Scientist,92,Shortlisted
+CAND003,Amitabh Sen,Web Developer,3,B.Tech,"HTML, CSS, JavaScript, React, Node.js, Express, MongoDB",Meta Front-End Developer Certificate,88,In Review
+CAND004,Ananya Deshmukh,AI Engineer,5,B.Tech,"Python, PyTorch, NLP, Computer Vision, Docker, SQL, Fast-API",Google TensorFlow Developer,94,Shortlisted
+CAND005,Rohan Mehta,Software Engineer,4,B.E.,"Java, Spring Boot, Microservices, SQL, Docker, Kubernetes, Git",Oracle Certified Java Programmer,89,In Review
+CAND006,Siddharth Menon,Machine Learning Engineer,3,M.Tech,"Python, Scikit-learn, XGBoost, MLOps, SQL, Docker, Git",AWS Certified Developer,91,Shortlisted
+CAND007,Neha Agarwal,HR Specialist,3,MBA,"Recruitment, Communication, HR Analytics, Sourcing, Excel",SHRM Certified Professional,85,In Review
+CAND008,Vikramaditya Rao,DevOps Engineer,5,B.Tech,"AWS, Docker, Kubernetes, CI/CD, Terraform, Linux, Python",AWS Solutions Architect,93,Shortlisted
+CAND009,Kavita Krishnan,Frontend Developer,2,B.Tech,"React, TypeScript, CSS, Redux, Next.js, Figma",Meta Front-End Developer,86,Interviewed
+CAND010,Tarun Bansal,Data Engineer,4,B.Tech,"Python, SQL, Spark, Airflow, Snowflake, ETL, Big Data",Databricks Certified Associate,90,Shortlisted

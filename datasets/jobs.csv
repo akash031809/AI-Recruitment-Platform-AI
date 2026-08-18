@@ -1,0 +1,11 @@
+job_id,job_title,department,required_skills,min_experience,education,description
+J101,AI Engineer,Engineering,"Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, SQL, NLP",2,B.Tech / M.Tech,"Looking for an AI Engineer to build NLP and machine learning models for enterprise platforms."
+J102,Machine Learning Engineer,Engineering,"Python, Machine Learning, Scikit-learn, XGBoost, MLOps, SQL, Docker",3,B.Tech / M.Tech,"Seeking an ML Engineer with experience in model deployment, XGBoost, and data pipelines."
+J103,Data Scientist,Analytics,"Python, R, SQL, Machine Learning, Statistics, Tableau, Pandas",2,B.Tech / M.S.,"Join our data team to analyze large datasets, build predictive models, and drive business insights."
+J104,Web Developer,Engineering,"HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, Tailwind",1,B.Sc / B.Tech,"Full Stack Web Developer required to construct responsive web portals and user interfaces."
+J105,Software Engineer,Engineering,"Java, Spring Boot, Microservices, SQL, Git, Docker, REST API",2,B.Tech / B.E.,"Software Engineer needed for backend service development, API integrations, and database design."
+J106,DevOps Engineer,Infrastructure,"AWS, Docker, Kubernetes, CI/CD, Linux, Terraform, Python, Bash",3,B.Tech,"DevOps practitioner needed to manage cloud infrastructure, build pipelines, and maintain uptime."
+J107,HR Specialist,Human Resources,"Recruitment, Communication, HR Analytics, Sourcing, Excel, Employee Relations",2,MBA / BBA,"HR professional needed for talent acquisition, candidate screening, and onboarding management."
+J108,Frontend Developer,Engineering,"React, TypeScript, CSS, Redux, Next.js, UI/UX, Figma",2,B.Tech / BCA,"Frontend engineer to build engaging user web applications with modern JS frameworks."
+J109,Data Engineer,Engineering,"Python, SQL, Spark, Airflow, Snowflake, ETL, Big Data, Hadoop",3,B.Tech,"Data Engineer required to architect ETL pipelines and cloud data warehousing solutions."
+J110,Cybersecurity Analyst,Security,"Network Security, SIEM, Penetration Testing, Python, Linux, Cryptography",2,B.Tech,"Analyst required for vulnerability assessment, threat monitoring, and network defense."
